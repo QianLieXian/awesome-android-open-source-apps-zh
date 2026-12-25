@@ -2269,6 +2269,7 @@
 
 #### 笔记、日记与 Markdown（82）
 
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) · 100% 離線優先食譜管理與每週飲食計畫應用程式，支援語音烹飪模式。 · [GitHub Releases](https://github.com/ShashankS1011/Annapurna/releases)
 - [Joplin](https://github.com/laurent22/joplin) · 支持跨平台同步的 Markdown 笔记和待办。手机和 Windows 都写笔记时，适合把资料放进同一套笔记库 · [F-Droid](https://f-droid.org/packages/net.cozic.joplin/) · [截图](https://f-droid.org/repo/net.cozic.joplin/en-US/phoneScreenshots/01.png)
 - [Logseq](https://github.com/logseq/logseq) · 大纲、日记和双向链接笔记。适合按天随手记录，后来再把相关条目串起来 · [F-Droid](https://f-droid.org/packages/com.logseq.app/)
 - [Markor](https://github.com/gsantner/markor) · 直接编辑 Markdown、纯文本和 Todo.txt。有同步盘或既有文件夹时，可以原地打开文件接着写 · [F-Droid](https://f-droid.org/packages/net.gsantner.markor/)
